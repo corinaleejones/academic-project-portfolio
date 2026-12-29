@@ -21,4 +21,4 @@ Business analysis; SQL/MySQL; relational modeling; AI agent configuration; instr
 ## Scope and attribution
 These are academic projects and reflections, not claims of professional AI deployment or company consulting work. Research findings are attributed to their sources. Proposed refinements and future work are identified explicitly. AI assistance was used in parts of the coursework and portfolio preparation; the AI Coach page describes the tools used for that project.
 
-This repository currently contains project case studies and a saved SQL schema. Original PDFs and presentation files are not yet included here.
+This repository includes project case studies, a saved SQL schema, the original AI Coach report, the original healthcare AI essay, and the final business analytics PowerPoint.

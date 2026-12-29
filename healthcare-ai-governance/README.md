@@ -28,3 +28,6 @@ World Health Organization. (2021, June 28). *WHO issues first global report on a
 
 ## Skills
 Knowledge transfer, responsible AI analysis, patient-centered implementation, accountability, monitoring concepts, stakeholder communication.
+
+## Original project file
+[Read the original Knowledge Hunt essay](Leading-Healthcare-AI-With-People-in-Mind.pdf)

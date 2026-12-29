@@ -37,3 +37,6 @@ Research synthesis; I did not build the cited forecasting models or run the comp
 
 ## Skills
 Research synthesis, predictive and prescriptive analytics, SWOT analysis, performance measurement, evidence evaluation, business communication.
+
+## Original project file
+[Download the final PowerPoint presentation](Prediction-Led-Prescription-Final.pptx)

@@ -22,3 +22,6 @@ Seven scenarios do not establish general reliability. Proposed instruction refin
 
 ## Skills
 AI agent configuration, instruction design, scenario testing, adversarial testing, responsible AI evaluation, risk assessment, documentation.
+
+## Original project file
+[Download the original AI Coach report](AI-Software-Agent-Copilot.pdf)
