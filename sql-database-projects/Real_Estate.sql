@@ -1,0 +1,39 @@
+-- Real Estate schema - MySQL
+-- Original saved academic course artifact.
+-- Review notes and limitations are documented in README.md.
+
+CREATE TABLE re_State (
+ StateID INT PRIMARY KEY AUTO_INCREMENT,
+ StateName VARCHAR(100) NOT NULL
+);
+CREATE TABLE re_City (
+ CityID INT PRIMARY KEY AUTO_INCREMENT,
+ CityName VARCHAR(100) NOT NULL,
+ StateID INT NOT NULL,
+ FOREIGN KEY (StateID) REFERENCES re_State(StateID)
+);
+CREATE TABLE re_ZipCode (
+ ZipCodeID INT PRIMARY KEY AUTO_INCREMENT,
+ ZipCode VARCHAR(30) NOT NULL,
+ CityID INT NOT NULL,
+ FOREIGN KEY (CityID) REFERENCES re_City(CityID)
+);
+CREATE TABLE re_HouseType (
+ HouseTypeID INT PRIMARY KEY AUTO_INCREMENT,
+ HouseTypeName VARCHAR(100) NOT NULL
+);
+CREATE TABLE re_House (
+ HouseID INT PRIMARY KEY AUTO_INCREMENT,
+ StreetAddress VARCHAR(150) NOT NULL,
+ ZipCodeID INT NOT NULL,
+ HouseTypeID INT NOT NULL,
+ FOREIGN KEY (ZipCodeID) REFERENCES re_ZipCode(ZipCodeID),
+ FOREIGN KEY (HouseTypeID) REFERENCES re_HouseType(HouseTypeID)
+);
+CREATE TABLE re_Sale (
+ SaleID INT PRIMARY KEY AUTO_INCREMENT,
+ HouseID INT NOT NULL,
+ SalesDate VARCHAR(30) NOT NULL,
+ Price VARCHAR(30) NOT NULL,
+ FOREIGN KEY (HouseID) REFERENCES re_House(HouseID)
+);
